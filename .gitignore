@@ -1,0 +1,40 @@
+# ======== BACKEND (.NET ADO.NET) ========
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+*.log
+*.dbmdl
+*.pdb
+*.mdf
+*.ldf
+appsettings.*.json
+.env
+secrets.json
+.idea/
+*.sqlite
+*.bak
+
+# ======== FRONTEND (React) ========
+node_modules/
+build/
+dist/
+.npm/
+.vscode/
+.DS_Store
+Thumbs.db
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# ======== MISC ========
+*.code-workspace
+*.tgz
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+coverage/
